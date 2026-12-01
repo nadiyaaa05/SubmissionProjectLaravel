@@ -7,5 +7,5 @@ use Illuminate\Database\Eloquent\Model;
 class jurusan extends Model
 {
     protected $table = 'jurusans';
-    protected $fillable = ['kode', 'nama'];
+    protected $fillable = ['kode', 'nama', 'jenjang', 'akreditasi', 'keterangan'];
 }
